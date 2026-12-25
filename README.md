@@ -25,12 +25,12 @@ erDiagram
 You need JDK 8 or later and MySQL Server.
 
 1. Create a database named `chtouroulocation` and import `Dump20250105.sql` into it.
-2. In `Chtourou Location/src/classes/JDBC.java`, set the connection to your own MySQL user and password.
-3. Open the `Chtourou Location` folder in IntelliJ IDEA and run `Main.java`.
+2. Set the `DB_USER` and `DB_PASSWORD` environment variables to your own MySQL login (`DB_USER` defaults to `root`).
+3. Open the `Chtourou Location` folder in IntelliJ IDEA and run `Main.java`. The sample accounts are invented: try `admin1@example.com` / `admin1` or `salma@example.com` / `client1`.
 
 ## What I would do differently today
 
-Read the database credentials from the environment, hash passwords, and separate the database code from the windows.
+Hash passwords and separate the database code from the windows.
 
 ## Stack
 

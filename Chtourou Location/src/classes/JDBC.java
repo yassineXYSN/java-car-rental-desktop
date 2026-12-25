@@ -9,7 +9,7 @@ public class JDBC {
     public Connection con;
     public JDBC() {
         try{
-            Connection con = DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/chtouroulocation","root","yassine123Y");
+            Connection con = DriverManager.getConnection("jdbc:mysql://127.0.0.1:3306/chtouroulocation",System.getenv().getOrDefault("DB_USER", "root"),System.getenv().getOrDefault("DB_PASSWORD", ""));
             this.con = con;
         }catch(SQLException e){
             System.out.println(e);

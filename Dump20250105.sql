@@ -39,7 +39,7 @@ CREATE TABLE `admins` (
 
 LOCK TABLES `admins` WRITE;
 /*!40000 ALTER TABLE `admins` DISABLE KEYS */;
-INSERT INTO `admins` VALUES (1,'yassine','chtourou','yassinechtourou03@gmail.com','Bardo 2000','admin123'),(2,'admin','admin','admin@gmail.com','11 admin street','admin123'),(4,'a','a','a','a','a');
+INSERT INTO `admins` VALUES (1,'Admin','One','admin1@example.com','Tunis','admin1'),(2,'Admin','Two','admin2@example.com','Tunis','admin2'),(4,'Admin','Four','admin4@example.com','Tunis','admin4');
 /*!40000 ALTER TABLE `admins` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -101,7 +101,7 @@ CREATE TABLE `clients` (
 
 LOCK TABLES `clients` WRITE;
 /*!40000 ALTER TABLE `clients` DISABLE KEYS */;
-INSERT INTO `clients` VALUES (1,'vvv','bbb','aaaa','eee','bb',0000000001),(2,'vvv','bbb','yassinechtourou03@gmail.com','eee','bb',0000000002),(3,'amine','kalai','kalai@gmail.com','ghazela','amine123',0000000001),(7,'c','c','c','c','c',0000000015),(8,'yassine','chtourou','yassinechtourou3@gmail.com','bardo','123',0000000000);
+INSERT INTO `clients` VALUES (1,'Salma','Mansouri','salma@example.com','Tunis','client1',0000000001),(2,'Yacine','Ayari','yacine@example.com','Sfax','client2',0000000002),(3,'Leila','Gharbi','leila@example.com','Sousse','client3',0000000001),(7,'Omar','Jebali','omar@example.com','Bizerte','client7',0000000015),(8,'Nour','Hamdi','nour@example.com','Nabeul','client8',0000000000);
 /*!40000 ALTER TABLE `clients` ENABLE KEYS */;
 UNLOCK TABLES;
 
